@@ -158,9 +158,13 @@ O trabalho foi elaborado visando apresentar uma breve aplicação prática sobre
 # REFERÊNCIAS
 
 https://creately.com/pt
+
 https://natahouse.com/pt
+
 https://kondado.com.br/blog/
+
 https://www.oracle.com/br/cloud/
+
 livro: Python Levado a Sério: Conselhos de um Faixa-preta Sobre Implantação,
 Escalabilidade, Testes e Outros Assuntos 
 
